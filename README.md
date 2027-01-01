@@ -1,2 +1,2 @@
-# wattnow-privacy
-Privacy Policy for WattNow by Crisalyn Apps
+# Tidyn Privacy Policy
+Privacy Policy for Tidyn by Crisalyn Apps
